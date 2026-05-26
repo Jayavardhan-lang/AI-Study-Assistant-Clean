@@ -1,0 +1,8 @@
+flask
+flask-cors
+flask-sqlalchemy
+pymysql
+pyjwt
+werkzeug
+cryptography
+groq

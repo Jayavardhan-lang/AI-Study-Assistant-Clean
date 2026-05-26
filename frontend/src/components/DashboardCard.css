@@ -1,0 +1,91 @@
+/* DashboardCard.css */
+
+.dash-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 24px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  backdrop-filter: blur(12px);
+  box-shadow: var(--shadow-card);
+  transition: var(--transition);
+  cursor: default;
+}
+
+.dash-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+}
+
+.dash-card-icon {
+  font-size: 2rem;
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.dash-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.dash-card-label {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.dash-card-value {
+  font-size: 2rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.dash-card-trend {
+  font-size: 0.78rem;
+  color: #10b981;
+  font-weight: 500;
+  margin-top: 2px;
+}
+
+/* Color variants */
+.dash-card--purple .dash-card-icon {
+  background: rgba(99, 102, 241, 0.15);
+}
+
+.dash-card--purple .dash-card-value {
+  color: #818cf8;
+}
+
+.dash-card--green .dash-card-icon {
+  background: rgba(16, 185, 129, 0.15);
+}
+
+.dash-card--green .dash-card-value {
+  color: #34d399;
+}
+
+.dash-card--orange .dash-card-icon {
+  background: rgba(245, 158, 11, 0.15);
+}
+
+.dash-card--orange .dash-card-value {
+  color: #fbbf24;
+}
+
+.dash-card--pink .dash-card-icon {
+  background: rgba(236, 72, 153, 0.15);
+}
+
+.dash-card--pink .dash-card-value {
+  color: #f472b6;
+}
